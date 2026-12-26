@@ -24,7 +24,7 @@
     reception: {
       start: istToUtc(2027, 1, 31, 18, 0), // Reception 6:00 PM IST
       end: istToUtc(2027, 1, 31, 21, 0),   // Reception ends 9:00 PM IST
-      during: 'The reception is underway at Rajiv Gandhi Town Hall, Chalakudy. We look forward to seeing you!',
+      during: 'The reception is underway at Crescent Convention Centre, Chalakudy. We look forward to seeing you!',
       after: 'Thank you for celebrating with Sooraj & Sivakami. Your love and blessings mean the world to us!'
     }
   };

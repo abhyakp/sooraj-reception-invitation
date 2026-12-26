@@ -1,6 +1,6 @@
 # Sooraj & Sivakami — Wedding Reception Invitation
 
-A western, pastel digital invitation (blush, white and sage, with roses and greenery) for the **wedding reception** on **Sunday, 31 January 2027, 6:00 PM – 9:00 PM** at Rajiv Gandhi Town Hall, Chalakudy.
+A western, pastel digital invitation (blush, white and sage, with roses and greenery) for the **wedding reception** on **Sunday, 31 January 2027, 6:00 PM – 9:00 PM** at Crescent Convention Centre, Chalakudy.
 Built with plain **HTML5, CSS3 and vanilla JavaScript**: no frameworks, no build step, no dependencies besides Google Fonts.
 
 ```
@@ -29,7 +29,7 @@ reception-invitation/
 | Couple | Sooraj & Sivakami |
 | Hosts | Mrs. Rajeswari S. & Mr. Sureshkumar C. K. |
 | Date | Sunday, 31 January 2027 (1202 Makaram 17) |
-| Reception | 6:00 PM – 9:00 PM, Rajiv Gandhi Town Hall, Chalakudy, Thrissur |
+| Reception | 6:00 PM – 9:00 PM, Crescent Convention Centre, Chalakudy, Thrissur |
 
 ## Run locally
 
