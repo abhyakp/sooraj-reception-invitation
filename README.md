@@ -41,12 +41,12 @@ npx serve .
 
 ## Live address (set before sharing)
 
-The site assumes GitHub Pages at **<https://abhyakp.github.io/sooraj-reception-invitation/>**.
+The site assumes GitHub Pages at **<https://reception.soorajwedssivakami.com/>**.
 If the repo name or domain is different, replace that address in:
 
 - `index.html` (canonical, `og:url`, `og:image`, `twitter:image`, JSON-LD `image`)
 - `robots.txt`, `sitemap.xml`
-- `404.html` (the `/sooraj-reception-invitation/` paths)
+- `404.html` (the `/` paths)
 
 ## Deploy on GitHub Pages
 

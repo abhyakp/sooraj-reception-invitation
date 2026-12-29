@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abhyakp.github.io/sooraj-reception-invitation/sitemap.xml
+Sitemap: https://reception.soorajwedssivakami.com/sitemap.xml
